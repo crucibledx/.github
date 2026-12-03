@@ -6,6 +6,8 @@ Thanks for helping improve Crucible. Contributions to every public Crucible repo
 
 Search existing issues before opening a new one. Use the bug report or feature request form so maintainers get the details they need. Use the Field report issue form to share how you use the tools; the Field reports discussion category will be an alternative once org Discussions is enabled. Do not use a public issue for a security report; follow the [security policy](https://github.com/crucibledx/.github/blob/main/SECURITY.md).
 
+All participants are expected to follow the [Contributor Covenant Code of Conduct](https://github.com/crucibledx/.github/blob/main/CODE_OF_CONDUCT.md).
+
 These repositories have project-specific contributor guides:
 
 - [Forge CLI](https://github.com/crucibledx/forge-cli/blob/main/CONTRIBUTING.md)
