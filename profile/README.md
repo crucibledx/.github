@@ -19,12 +19,13 @@ Crucible builds open-source infrastructure for coding harnesses. Forge distribut
 | --- | --- | --- | --- |
 | **[Forge CLI](https://github.com/crucibledx/forge-cli)** | Shipped (v0.7.0) | Distributes skills, rules, and workflows from Git or local sources to coding harnesses | [Docs](https://crucibledx.dev/forge) · [Install](https://crucibledx.dev/getting-started/installation) |
 | **[Forge Skills Starter](https://github.com/crucibledx/forge-skills-starter)** | Shipped | Convention-based template for building, testing, and delivering agent resources | [Docs](https://crucibledx.dev/starter/overview) |
-| **[Ember](https://github.com/crucibledx/ember)** | In development | Go OpenTelemetry Collector distribution for session trees, usage, MCP, and work attribution | [Overview](https://crucibledx.dev/ember) |
-| **Smelt** | Designed | Shared plugin engine library | [Roadmap](https://crucibledx.dev/platform/roadmap) |
-| **Anvil** | Designed | SDK for third-party plugin development | [Roadmap](https://crucibledx.dev/platform/roadmap) |
-| **Lathe** | Designed | MCP server that exposes Forge commands as MCP tools | [Roadmap](https://crucibledx.dev/platform/roadmap) |
-| **Foundry** | Designed | Plugin registry and marketplace for community resources | [Roadmap](https://crucibledx.dev/platform/roadmap) |
-| **Cast** | Designed | Frontend and embed scaffolding CLI | [Roadmap](https://crucibledx.dev/platform/roadmap) |
+| **[Ember](https://github.com/crucibledx/ember)** | Pre-release (v0.1.0-alpha.2) | Go OpenTelemetry Collector distribution for session trees, usage, and work attribution | [Overview](https://crucibledx.dev/ember) · [Release](https://github.com/crucibledx/ember/releases/tag/v0.1.0-alpha.2) |
+| **[Tundish](https://github.com/crucibledx/tundish)** | In development | Slack app and Cloudflare Worker that route messages to Crucible workstreams | [Setup](https://github.com/crucibledx/tundish#setup) |
+| **Smelt** | Planned | Shared plugin engine library | [Roadmap](https://crucibledx.dev/platform/roadmap) |
+| **Anvil** | Planned | SDK for third-party plugin development | [Roadmap](https://crucibledx.dev/platform/roadmap) |
+| **Lathe** | Planned | MCP server that exposes Forge commands as MCP tools | [Roadmap](https://crucibledx.dev/platform/roadmap) |
+| **Foundry** | Planned | Plugin registry and marketplace for community resources | [Roadmap](https://crucibledx.dev/platform/roadmap) |
+| **Cast** | Planned | Frontend and embed scaffolding CLI | [Roadmap](https://crucibledx.dev/platform/roadmap) |
 
 ## Forge CLI at a glance
 
@@ -49,9 +50,9 @@ Forge v0.8 will add Agent Plugins 1.0 delivery through Droid and Claude Code fir
 
 ## Ember
 
-Ember is written in Go as a custom OpenTelemetry Collector distribution. Machine agents and an optional gateway reconstruct one trace tree per session or workstream across processes and machines. `ember.work.id` groups related work across coding harnesses.
+Ember is written in Go as a custom OpenTelemetry Collector distribution. It reconstructs one trace tree per session and exports standard OTLP traces, logs, and metrics to an existing backend. `ember.work.id` groups related work across coding harnesses. Content capture is off by default.
 
-The initial design supports Droid and Claude Code, standard OTLP export to existing backends, usage and MCP attribution, and content capture off by default.
+[v0.1.0-alpha.2](https://github.com/crucibledx/ember/releases/tag/v0.1.0-alpha.2) is a preview for macOS on Apple silicon with a Droid adapter. Claude Code support, gateway mode, and dashboards remain planned.
 
 ## Get started
 
