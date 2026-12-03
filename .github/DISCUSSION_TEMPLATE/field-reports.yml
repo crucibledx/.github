@@ -1,0 +1,36 @@
+title: "[Field report]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share a lightweight public report about using Crucible. Do not include private setup details, dashboards, or data snapshots. Use a bug report for reproducible defects and a feature request for proposals.
+  - type: input
+    id: what_ran
+    attributes:
+      label: What you ran
+      description: Name the Crucible tool and version.
+      placeholder: Forge v0.7.0
+    validations:
+      required: true
+  - type: textarea
+    id: worked
+    attributes:
+      label: What worked
+      description: Briefly describe what went well or what you built.
+    validations:
+      required: true
+  - type: textarea
+    id: broke
+    attributes:
+      label: What broke
+      description: Briefly describe anything that failed or surprised you. Leave this empty if nothing broke.
+    validations:
+      required: false
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Name your operating system and coding harness, including versions when useful.
+      placeholder: macOS 15, Droid
+    validations:
+      required: true

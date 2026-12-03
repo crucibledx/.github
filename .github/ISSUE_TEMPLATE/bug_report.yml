@@ -1,0 +1,65 @@
+name: Bug report
+description: Report a reproducible problem in this repository
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. Search existing issues first, and do not include passwords, tokens, or other secrets.
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: List the smallest set of steps that demonstrates the problem.
+      placeholder: |
+        1. Run or open ...
+        2. Enter or select ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: What happened instead? Include error messages where relevant.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      description: Name the release, package version, or commit you tested.
+      placeholder: v0.7.0 or a full commit SHA
+    validations:
+      required: false
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Include your operating system and relevant runtime, harness, browser, or tool versions.
+      placeholder: macOS 15, Bun 1.4.2, Droid ...
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs or output
+      description: Paste a minimal, redacted excerpt. Do not attach credentials or private setup files.
+      render: shell
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Add screenshots, related issues, or anything else that helps explain the problem.
+    validations:
+      required: false
