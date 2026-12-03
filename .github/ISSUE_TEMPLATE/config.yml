@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Crucible documentation
+    url: https://crucibledx.dev
+    about: Read the product, installation, and private setup guides before opening an issue.
+  - name: Installation guide
+    url: https://crucibledx.dev/getting-started/installation
+    about: Follow the documented installation and setup steps for Forge.
+  - name: Crucible Discussions
+    url: https://github.com/crucibledx/.github/discussions
+    about: Ask questions, share work, or browse field reports. Works after maintainers enable org Discussions.
